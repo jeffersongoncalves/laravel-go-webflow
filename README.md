@@ -2,6 +2,10 @@
 
 # Laravel Go Webflow
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-webflow?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webflow/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-webflow/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-webflow/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-webflow?style=flat-square)](LICENSE.md)
+
 [Webflow Data API v2](https://developers.webflow.com/data/reference) client for [Laravel for Go](https://go.laravel.com): sites and publishing, CMS collections and items, forms and submissions.
 
 Go port of [jeffersongoncalves/laravel-webflow](https://github.com/jeffersongoncalves/laravel-webflow).
